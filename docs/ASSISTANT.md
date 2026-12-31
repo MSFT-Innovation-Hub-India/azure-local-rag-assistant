@@ -1,5 +1,9 @@
 # PDF assistant: implementation and reproducible runbook
 
+For the commands used on the Link cluster, what changed during setup, and how
+to rebuild the images in another tenant, see the
+[new-cluster deployment guide](solution-deployment-guidance.md).
+
 **Detailed operational reference and deployment record.** For the short
 try-it flow, start with [the README](../README.md), then
 [prerequisites](PREREQUISITES.md) -> [deployment](DEPLOYMENT.md) ->

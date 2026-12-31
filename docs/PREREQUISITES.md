@@ -347,7 +347,8 @@ kubectl --context zines-22325-aks apply --server-side -f `
     https://github.com/kubernetes-sigs/gateway-api-inference-extension/releases/download/v1.5.0/manifests.yaml
 if ($LASTEXITCODE -ne 0) { throw "Inference Extension CRD installation failed." }
 
-helm repo add istio https://istio-release.storage.googleapis.com/charts
+# The former istio-release.storage.googleapis.com repository was retired (403).
+helm repo add istio https://blob.istio.io/istio-release/charts --force-update
 if ($LASTEXITCODE -ne 0) { throw "Cannot add Istio chart repository." }
 helm repo update
 if ($LASTEXITCODE -ne 0) { throw "Helm repository refresh failed." }

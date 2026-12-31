@@ -160,6 +160,7 @@ and [browser access flow](./docs/CONNECTIVITY.md#browser-to-application-architec
 | Chunking and vector search | [Python chunking, MiniLM/FastEmbed, Qdrant and Qwen roles](./ARCHITECTURE.md#chunking-embeddings-and-vector-storage) |
 | Shared engine and new scenarios | [Shared services](./docs/SCENARIOS.md#what-stays-shared) / [Create a scenario](./docs/SCENARIOS.md#1-create-a-scenario) / [Publish it](./docs/SCENARIOS.md#3-publish-to-the-existing-cluster) |
 | Images, Dockerfile and YAML | [Packaging](./docs/DEPLOYMENT.md#what-is-packaged) / [Guarded deployment](./docs/DEPLOYMENT.md#4-preflight-then-deploy-the-assistant) |
+| New-cluster deployment | [Link cluster commands, setup fixes and cross-tenant image builds](./docs/solution-deployment-guidance.md) |
 | Code and runtime pipelines | [Code map](./docs/DEVELOPMENT.md#code-map) / [Indexing](./docs/DEVELOPMENT.md#pipeline-1-ingest-and-index-a-content-release) / [Question/answer flow](./docs/DEVELOPMENT.md#pipeline-2-answer-a-question) |
 | Testing | [Test coverage and commands](./docs/DEVELOPMENT.md#testing) / [Recorded lab validation](./docs/ASSISTANT.md#validation-record) |
 | Detailed operations and recovery | [Runbook](./docs/ASSISTANT.md) / [Core upgrades](./docs/ASSISTANT.md#subsequent-core-upgrades-rebuild-only-the-application) / [Safe recovery](./docs/DEPLOYMENT.md#safe-recovery) |
